@@ -17,6 +17,7 @@ La programación reactiva se basa en el patrón Observer, que permite a los obje
 En resumen, la programación reactiva es un enfoque innovador que ha transformado la forma en que se desarrollan aplicaciones móviles y web. Este enfoque se centra en los datos y la ejecución asíncrona de las operaciones que se realizan sobre ellos, lo que permite una mejor experiencia de usuario y un mejor rendimiento del código. Además, los sistemas reactivos son altamente tolerantes a los fallos y pueden adaptarse a diferentes situaciones, lo que les permite mantener una calidad consistente en el servicio.
 
 Bibliograafía:
+
 [1] https://github-wiki-see.page/m/HugoPaz417/Consulta_Programacion_Reactiva/wiki/Programacion-Reactiva
 
 [2] https://github.com/javiervelezreyes/charlas.html5-spain.arquitecturas-reactivas
