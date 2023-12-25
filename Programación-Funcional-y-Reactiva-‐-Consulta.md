@@ -30,7 +30,7 @@ Bibliograafía:
 
 
 
-## Manifiesto Reactivo en Programación Reactiva
+## Manifiesto Reactivo 
 
 El Manifiesto Reactivo es un documento que establece los principios fundamentales para el desarrollo de sistemas reactivos. Se centra en la construcción de aplicaciones que sean resilientes, escalables y orientadas a mensajes. Estos principios incluyen la capacidad de responder a cambios en las condiciones del sistema, la elasticidad para manejar cargas de trabajo variables y la tolerancia a fallos. El Manifiesto Reactivo aboga por un enfoque basado en el intercambio de mensajes asíncronos y la gestión de la concurrencia. Además, promueve la transparencia en la comunicación entre los componentes del sistema y la capacidad de recuperación ante fallos. Este enfoque es especialmente relevante en el desarrollo de aplicaciones modernas, donde la reactividad y la capacidad de escalar son fundamentales para proporcionar una experiencia de usuario óptima.
 
@@ -38,16 +38,14 @@ El Manifiesto Reactivo se originó en el contexto de la programación reactiva, 
 
 En resumen, el Manifiesto Reactivo es un documento fundamental que establece los principios esenciales para el desarrollo de sistemas reactivos, los cuales son críticos en el contexto de las aplicaciones modernas que requieren reactividad, escalabilidad y resiliencia.
 
-Para más detalles sobre el Manifiesto Reactivo y su aplicación en el desarrollo de sistemas, se pueden consultar las siguientes fuentes:
+Bibliografía:
 
-- [Integración de componentes Enterprise Java Beans y Front End Angular para analizar el desempeño de acceso a datos](https://www.semanticscholar.org/paper/54d062e73b6e2d4f60d1c61e1b16956dbb4e2355)
-- [Cambio del entorno Netbeans+Java al entorno Colaboratory+Python para el aprendizaje de algoritmos basados en Adaboost. Valoración inicial de los resultados obtenidos](https://www.semanticscholar.org/paper/a8101d1bbe78811352bb0ff3fca115df46b2cf11)
-
-Estos recursos proporcionan información adicional sobre la implementación y los beneficios del Manifiesto Reactivo en diferentes contextos de desarrollo de software.
-
-Citations:
 [1] https://www.semanticscholar.org/paper/54d062e73b6e2d4f60d1c61e1b16956dbb4e2355
+
 [2] https://www.semanticscholar.org/paper/a8101d1bbe78811352bb0ff3fca115df46b2cf11
+
 [3] https://www.semanticscholar.org/paper/79a4867da9690b4fb902df594739b746fbd629a8
+
 [4] https://www.semanticscholar.org/paper/1de379f99b2a08487e01e69cc69ba13693f55549
+
 [5] https://www.semanticscholar.org/paper/6c493dd19a6668d9c239484707bdf0394fa75cbe
