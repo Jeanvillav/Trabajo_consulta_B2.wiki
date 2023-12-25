@@ -49,3 +49,40 @@ Bibliografía:
 [4] https://www.semanticscholar.org/paper/1de379f99b2a08487e01e69cc69ba13693f55549
 
 [5] https://www.semanticscholar.org/paper/6c493dd19a6668d9c239484707bdf0394fa75cbe
+
+El patrón Observer en la programación reactiva es un concepto fundamental en la arquitectura de sistemas reactivos. A continuación, se ampliará la información sobre el patrón Observer y su aplicación en la programación reactiva en un formato Wiki en GitHub:
+
+## Patrón Observer
+
+El patrón Observer es un patrón de diseño que se utiliza para establecer una relación de dependencia entre un sujeto (o "observable") y uno o varios observadores. Cuando el sujeto cambia, notifica a sus observadores, permitiéndoles así reaccionar a los cambios. En el contexto de la programación reactiva, este patrón es esencial para la propagación de cambios y la actualización de las interfaces de usuario en respuesta a eventos. Se implementa en numerosas marcos y bibliotecas de programación reactiva, como RxJava, Reactor y RxJS.
+
+### Conceptos clave
+
+- **Sujeto (Observable)**: Es la entidad que tiene datos y puede tener múltiples observadores. El sujeto se encarga de notificar a sus observadores cuando ocurre un cambio en sus datos.
+- **Observador**: Es la entidad que se suscribe a un sujeto y recibe notificaciones cuando se producen cambios en los datos del sujeto. Los observadores pueden ser humanos (por ejemplo, usuarios de una interfaz de usuario) o sistemas (por ejemplo, componentes de un sistema de información).
+- **Notificación**: Es el evento que el sujeto genera para informar a sus observadores sobre un cambio en sus datos.
+- **Suscribir**: Es la acción que realiza un observador para indicar que desea recibir notificaciones del sujeto.
+- **Desuscribir**: Es la acción que realiza un observador para indicar que ya no desea recibir notificaciones del sujeto.
+
+### Implementación en la programación reactiva
+
+En la programación reactiva, el patrón Observer se implementa a través de diferentes mecanismos y bibliotecas, dependiendo del lenguaje de programación y el enfoque adoptado. Algunos ejemplos de implementaciones incluyen:
+
+1. **RxJava**: Es una biblioteca para la programación reactiva en Java que permite crear flujos de datos y propagar cambios utilizando el patrón Observer. Los observadores se suscriben a los flujos de datos y reciben notificaciones cuando ocurren cambios.
+
+2. **Reactor**: Es un lenguaje de programación funcional para la programación reactiva que utiliza el patrón Observer para manejar la propagación de eventos y la actualización de las interfaces de usuario. Reactor se basa en la arquitectura de streams de funciones, lo que permite una expresión simple y concisa de flujos de datos y reacciones a eventos.
+
+3. **RxJS**: Es una biblioteca de JavaScript para la programación reactiva que implementa el patrón Observer en el navegador. RxJS permite crear flujos de datos en JavaScript y propagar cambios utilizando observadores, suscribers y operadores.
+Entonces podemos decir que el patrón Observer en la programación reactiva sirve y se utiliza para manejar flujos de datos, propagar cambios y reaccionar a eventos de manera eficiente y desacoplada.
+
+Bibliografía:
+
+[1] https://www.semanticscholar.org/paper/f31ba29967111c04d817ccce204cc5e01bcebd5f
+
+[2] https://www.semanticscholar.org/paper/8f63df7c5a9581988278c5c49d0a34c98c1a90df
+
+[3] https://www.semanticscholar.org/paper/cc3dd81d51eff36762ec5a828472e2e5494a6e04
+
+[4] https://www.semanticscholar.org/paper/c68fff949ed74d697d8c8773f55c87a77812621e
+
+[5] https://www.semanticscholar.org/paper/1598ea6141410c982cc81a9f5a6717c022b30ae7
