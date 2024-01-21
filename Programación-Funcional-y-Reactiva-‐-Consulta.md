@@ -18,15 +18,13 @@ En resumen, la programación reactiva es un enfoque innovador que ha transformad
 
 Bibliograafía:
  
-[1] https://github-wiki-see.page/m/HugoPaz417/Consulta_Programacion_Reactiva/wiki/Programacion-Reactiva
+[1] https://github.com/javiervelezreyes/charlas.html5-spain.arquitecturas-reactivas
 
-[2] https://github.com/javiervelezreyes/charlas.html5-spain.arquitecturas-reactivas
+[2] https://github.com/codeandcoke/java-reactiva
 
-[3] https://github.com/codeandcoke/java-reactiva
+[3] https://www.paradigmadigital.com/dev/programacion-reactiva-spring-webflux-spring-data/
 
-[4] https://www.paradigmadigital.com/dev/programacion-reactiva-spring-webflux-spring-data/
-
-[5] https://www.3androides.com/actualidad/281-que-es-la-programacion-reactiva
+[4] https://www.3androides.com/actualidad/281-que-es-la-programacion-reactiva
 
 
 
@@ -86,3 +84,42 @@ Bibliografía:
 [4] https://www.semanticscholar.org/paper/c68fff949ed74d697d8c8773f55c87a77812621e
 
 [5] https://www.semanticscholar.org/paper/1598ea6141410c982cc81a9f5a6717c022b30ae7
+
+
+## Ventajas Y Desventajas de la programación reactiva
+
+La programación reactiva es un paradigma de programación que se centra en la propagación eficiente de cambios y la gestión de flujos de datos. A continuación, se amplía la información sobre las ventajas y desventajas de la programación reactiva:
+
+## Ventajas
+
+1. **Capacidad de manejar grandes cantidades de datos:**
+   - La programación reactiva es especialmente eficiente para gestionar flujos de datos en tiempo real y grandes conjuntos de datos. Proporciona mecanismos para manejar de manera eficiente la información en constante cambio.
+
+2. **Escalabilidad:**
+   - La arquitectura reactiva está diseñada para escalar fácilmente, permitiendo que las aplicaciones gestionen un aumento en la carga de trabajo de manera eficiente. Esto es esencial en entornos donde se espera un crecimiento significativo.
+
+3. **Capacidad de respuesta:**
+   - Al permitir la gestión asincrónica de eventos, la programación reactiva puede mejorar la capacidad de respuesta de las aplicaciones, asegurando una experiencia de usuario más fluida y rápida.
+
+4. **Capacidad de manejar eventos asincrónicos:**
+   - La programación reactiva es especialmente útil para manejar eventos asincrónicos, como clics de usuarios, solicitudes de red y actualizaciones de bases de datos, facilitando la creación de sistemas altamente reactivos.
+
+5. **Mejora de la eficiencia y calidad del código:**
+   - La programación reactiva fomenta la creación de código más modular, mantenible y fácil de entender. Al adoptar patrones reactivos, los desarrolladores pueden escribir código más limpio y eficiente.
+
+## Desventajas
+
+1. **Complejidad de la programación reactiva:**
+   - Implementar la programación reactiva puede ser complejo, especialmente para desarrolladores que no están familiarizados con los conceptos y patrones asociados. La adopción de nuevas técnicas y la comprensión de los flujos de datos reactivos pueden requerir tiempo y esfuerzo.
+
+2. **Curva de aprendizaje empinada para algunos desarrolladores:**
+   - Algunos desarrolladores pueden encontrar que la transición a la programación reactiva implica una curva de aprendizaje empinada, ya que implica un cambio en la forma de pensar y abordar el desarrollo de software. Esto puede afectar inicialmente la productividad del equipo.
+
+La programación reactiva puede ser utilizada en diversos proyectos de software, como aplicaciones web y móviles, y puede mejorar la eficiencia y la calidad del código. Sin embargo, también es importante tener en cuenta las desventajas, como la complejidad y la curva de aprendizaje, para determinar si la programación reactiva es adecuada para un proyecto específico.
+
+Citations:
+[1] https://www.semanticscholar.org/paper/ec93587e19d5f070872e2666aae4567fe8b26c3a
+[2] https://www.semanticscholar.org/paper/3001d179d6259c905770ef4b8cc3933d13ea3d8a
+[3] https://www.semanticscholar.org/paper/d3064bb5dfdde74329bea62458cb3048c69717bb
+[4] https://www.semanticscholar.org/paper/e7ccc5b65d853f24277205ad569828b290f80a87
+[5] https://www.semanticscholar.org/paper/4ef455dfae10b4bcc724d37cada66d593bf2768b
