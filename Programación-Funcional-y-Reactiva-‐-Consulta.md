@@ -123,3 +123,38 @@ Citations:
 [3] https://www.semanticscholar.org/paper/d3064bb5dfdde74329bea62458cb3048c69717bb
 [4] https://www.semanticscholar.org/paper/e7ccc5b65d853f24277205ad569828b290f80a87
 [5] https://www.semanticscholar.org/paper/4ef455dfae10b4bcc724d37cada66d593bf2768b
+
+
+## Frameworks 
+
+Los frameworks en la programación reactiva son herramientas que permiten a los programadores desarrollar aplicaciones event-driven de forma declarativa. Estos frameworks son utilizados tanto en el ámbito de lenguajes de programación reactiva como en sistemas distribuidos. Sin embargo, se ha argumentado que los enfoques actuales no son adecuados para implementar sistemas distribuidos reactivos, ya que dependen de puntos de coordinación centralizados y asumen la ausencia de fallos parciales en los sistemas que soportan[1].
+
+Además, se ha investigado sobre los requisitos de los lenguajes de programación de agentes para la programación de robots autónomos, donde se menciona la necesidad de reactividad en tiempo real a eventos como uno de los requisitos clave[3].
+
+En resumen, los frameworks en la programación reactiva son fundamentales para el desarrollo de aplicaciones event-driven, tanto en entornos de programación como en sistemas distribuidos. Sin embargo, es importante considerar los desafíos específicos que surgen al implementar sistemas distribuidos reactivos y asegurar que los frameworks utilizados sean adecuados para estas aplicaciones.
+
+### Unipept Visualizations
+
+El Unipept Visualizations es un paquete JavaScript que genera visualizaciones interactivas de datos cuantitativos tanto jerárquicos como no jerárquicos[1]. Este paquete proporciona cuatro visualizaciones diferentes: un sunburst, un treemap, un treeview y un heatmap. Cada visualización es completamente configurable, admite TypeScript y utiliza la excelente biblioteca D3.js[1].
+
+El Unipept Visualizations está disponible para descargar en NPM: <https://npmjs.com/unipept-visualizations> y todos los códigos fuente están disponibles en GitHub bajo la licencia MIT: <https://github.com/unipept/unipept-visualizations>[1].
+
+### QWiki
+
+QWiki es una aproximación novedosa para integrar un portal wiki-like y un foro de preguntas y respuestas (QnA) en un único sitio web, buscando la unión de las prácticas de construcción colaborativa de conocimiento independientes[2]. La investigación experimental demuestra que QWiki ayuda en el proceso de adquisición y construcción de conocimiento[2]. El modelo propuesto resalta la importancia de la interacción entre un portal wiki-like y un foro de preguntas y respuestas[2].
+
+### Agent Programming Languages
+
+La investigación sobre los lenguajes de programación de agentes para la programación de robots autónomos ha identificado la necesidad de reactividad en tiempo real a eventos como uno de los requisitos clave[3].
+
+### Sol Genomics Network
+
+El Sol Genomics Network (SGN) es un proyecto de software abierto que desarrolla y mejora un complejo sistema para almacenar, integrar y analizar datos biológicos[4]. El SGN es una base de datos clade-orientada que contiene datos biológicos para especies en la Solanaceae y sus parientes cercanos, con tipos de datos que van desde cromosomas y genes a fenotipos y accesiones[4]. El SGN alberga varios mapas genómicos y secuencias, incluyendo un pre-lanzamiento del genoma de tomate (Solanum lycopersicum cv Heinz 1706)[4]. Un nuevo componente de transcriptoma ha sido agregado para almacenar datos de RNA-seq y microarray[4].
+
+El SGN es un proyecto de software abierto, donde todos los códigos y trabajos de desarrollo están públicamente visibles en GitHub[4]. La arquitectura del SGN combina esquemas específicos de SGN y el esquema comunitario desarrollado Chado (<http://gmod.org/wiki/Chado>) para compatibilidad con otros sistemas de bases de datos genómicas[4]. El modelo de curación del SGN es comunidad-conduce, permitiendo a los investigadores agregar y editar información utilizando herramientas web sencillas[4]. Actualmente, más de cien anotadores de la comunidad ayudan a curar la base de datos[4]. El SGN puede accederse en <http://solgenomics.net/>[4].
+
+Citations:
+[1] https://pubmed.ncbi.nlm.nih.gov/34390575/
+[2] https://www.semanticscholar.org/paper/4ef455dfae10b4bcc724d37cada66d593bf2768b
+[3] https://www.semanticscholar.org/paper/7bec4fe28e8ec8be4b9d73529d4cad96fc3180d0
+[4] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3013765/
