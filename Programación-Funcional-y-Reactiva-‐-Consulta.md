@@ -113,35 +113,41 @@ El SGN es un proyecto de software abierto, donde todos los códigos y trabajos d
 Operadores en la programación reactiva
 Los operadores son elementos fundamentales en la programación reactiva, ya que permiten manipular y transformar flujos de datos de manera eficiente y declarativa. Estos operadores pueden aplicarse a flujos de datos para realizar una amplia variedad de tareas, como filtrar, transformar, combinar y manipular eventos.
 
-Tipos de operadores
+## Operadores en la programación reactiva
+
+Los operadores son elementos fundamentales en la programación reactiva, ya que permiten manipular y transformar flujos de datos de manera eficiente y declarativa. Estos operadores pueden aplicarse a flujos de datos para realizar una amplia variedad de tareas, como filtrar, transformar, combinar y manipular eventos.
+
+### Tipos de operadores
+
 Los operadores en la programación reactiva pueden clasificarse en varias categorías, según la función que desempeñan:
 
-Operadores de creación: Generan flujos de datos a partir de diferentes fuentes, como colecciones, eventos del sistema o datos asincrónicos.
+1. **Operadores de creación**: Generan flujos de datos a partir de diferentes fuentes, como colecciones, eventos del sistema o datos asincrónicos.
 
-Operadores de transformación: Modifican los elementos de un flujo de datos, aplicando funciones de transformación a cada elemento.
+2. **Operadores de transformación**: Modifican los elementos de un flujo de datos, aplicando funciones de transformación a cada elemento.
 
-Operadores de filtrado: Se utilizan para seleccionar elementos específicos de un flujo de datos, según ciertos criterios de filtrado.
+3. **Operadores de filtrado**: Se utilizan para seleccionar elementos específicos de un flujo de datos, según ciertos criterios de filtrado.
 
-Operadores de combinación: Permiten combinar múltiples flujos de datos en uno solo, ya sea concatenando, fusionando o combinando los elementos de los flujos de entrada.
+4. **Operadores de combinación**: Permiten combinar múltiples flujos de datos en uno solo, ya sea concatenando, fusionando o combinando los elementos de los flujos de entrada.
 
-Operadores de multicast: Comparten un flujo de datos entre múltiples suscriptores, permitiendo que varios observadores reciban las mismas actualizaciones.
+5. **Operadores de multicast**: Comparten un flujo de datos entre múltiples suscriptores, permitiendo que varios observadores reciban las mismas actualizaciones.
 
-Operadores de manejo de errores: Gestionan errores que pueden ocurrir durante la emisión o manipulación de datos, proporcionando mecanismos para manejar y recuperarse de estas situaciones.
+6. **Operadores de manejo de errores**: Gestionan errores que pueden ocurrir durante la emisión o manipulación de datos, proporcionando mecanismos para manejar y recuperarse de estas situaciones.
 
-Operadores de utilidad, condicionales y booleanos: Realizan operaciones útiles, lógicas o condicionales en los flujos de datos, permitiendo tomar decisiones o aplicar transformaciones basadas en ciertas condiciones.
+7. **Operadores de utilidad, condicionales y booleanos**: Realizan operaciones útiles, lógicas o condicionales en los flujos de datos, permitiendo tomar decisiones o aplicar transformaciones basadas en ciertas condiciones.
 
-Operadores matemáticos: Realizan operaciones matemáticas en los elementos de los flujos de datos, como suma, resta, multiplicación o división.
+8. **Operadores matemáticos**: Realizan operaciones matemáticas en los elementos de los flujos de datos, como suma, resta, multiplicación o división.
 
-Ejemplos de operadores comunes
+### Ejemplos de operadores comunes
+
 Algunos ejemplos de operadores comunes en la programación reactiva incluyen:
 
-map(): Transforma cada elemento de un flujo de datos aplicando una función de mapeo.
-filter(): Filtra los elementos de un flujo de datos según un criterio de filtrado.
-merge(): Combina múltiples flujos de datos en un solo flujo, emitiendo los elementos en el orden en que se reciben.
-zip(): Combina elementos de múltiples flujos de datos en pares, emitiendo un nuevo par cada vez que se reciben elementos en todos los flujos de entrada.
-flatMap(): Transforma cada elemento de un flujo de datos en un nuevo flujo, y luego combina todos los flujos resultantes en uno solo.
-retry(): Reintenta emitir los elementos de un flujo de datos en caso de que ocurra un error, hasta que se complete con éxito o se alcance un límite de intentos.
-Estos son solo algunos ejemplos de los numerosos operadores disponibles en las bibliotecas de programación reactiva. Los operadores permiten realizar manipulaciones sofisticadas en los flujos de datos de manera declarativa y eficiente, lo que facilita la construcción de aplicaciones reactivas complejas.
+- `map()`: Transforma cada elemento de un flujo de datos aplicando una función de mapeo.
+- `filter()`: Filtra los elementos de un flujo de datos según un criterio de filtrado.
+- `merge()`: Combina múltiples flujos de datos en un solo flujo, emitiendo los elementos en el orden en que se reciben.
+- `zip()`: Combina elementos de múltiples flujos de datos en pares, emitiendo un nuevo par cada vez que se reciben elementos en todos los flujos de entrada.
+- `flatMap()`: Transforma cada elemento de un flujo de datos en un nuevo flujo, y luego combina todos los flujos resultantes en uno solo.
+- `retry()`: Reintenta emitir los elementos de un flujo de datos en caso de que ocurra un error, hasta que se complete con éxito o se alcance un límite de intentos.
+
 Bibliografía:
 [1] https://pubmed.ncbi.nlm.nih.gov/34390575/
 [2] https://www.semanticscholar.org/paper/4ef455dfae10b4bcc724d37cada66d593bf2768b
