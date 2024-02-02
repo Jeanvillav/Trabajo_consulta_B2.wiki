@@ -152,6 +152,5 @@ Algunos ejemplos de operadores comunes en la programación reactiva incluyen:
 
 1. [Curso de programación reactiva en Java - FormadoresIT](https://formadoresit.es/formacion-en-empresas/formacion/cursos-java-madrid/cursos-servicios-web/curso-programacion-reactiva-java/)
 2. [El paradigma de la programación reactiva: claves para entenderla - Blog de GFT](https://blog.gft.com/es/2018/03/06/el-paradigma-de-la-programacion-reactiva-claves-para-entenderla/)
-3. [Programación reactiva - DannyelOj/CONSULTA2BIM_PROG_REAC Wiki](https://github-wiki-see.page/m/DannyelOj/CONSULTA2BIM_PROG_REAC/wiki/Programaci%C3%B3n-Reactiva)
-4. [Programación reactiva - DevExpert](https://devexpert.io/programacion-reactiva/)
-5. [Programación reactiva: uso de la librería RxJS - Adictos al Trabajo](https://www.adictosaltrabajo.com/2017/11/14/programacion-reactiva-uso-de-la-libreria-rxjs/)
+3. [Programación reactiva - DevExpert](https://devexpert.io/programacion-reactiva/)
+4. [Programación reactiva: uso de la librería RxJS - Adictos al Trabajo](https://www.adictosaltrabajo.com/2017/11/14/programacion-reactiva-uso-de-la-libreria-rxjs/)
