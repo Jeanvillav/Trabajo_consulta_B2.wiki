@@ -117,7 +117,7 @@ La programación reactiva es un paradigma de programación que se centra en la p
 
 La programación reactiva puede ser utilizada en diversos proyectos de software, como aplicaciones web y móviles, y puede mejorar la eficiencia y la calidad del código. Sin embargo, también es importante tener en cuenta las desventajas, como la complejidad y la curva de aprendizaje, para determinar si la programación reactiva es adecuada para un proyecto específico.
 
-Citations:
+Bibliografía:
 [1] https://www.semanticscholar.org/paper/ec93587e19d5f070872e2666aae4567fe8b26c3a
 [2] https://www.semanticscholar.org/paper/3001d179d6259c905770ef4b8cc3933d13ea3d8a
 [3] https://www.semanticscholar.org/paper/d3064bb5dfdde74329bea62458cb3048c69717bb
@@ -153,8 +153,59 @@ El Sol Genomics Network (SGN) es un proyecto de software abierto que desarrolla 
 
 El SGN es un proyecto de software abierto, donde todos los códigos y trabajos de desarrollo están públicamente visibles en GitHub[4]. La arquitectura del SGN combina esquemas específicos de SGN y el esquema comunitario desarrollado Chado (<http://gmod.org/wiki/Chado>) para compatibilidad con otros sistemas de bases de datos genómicas[4]. El modelo de curación del SGN es comunidad-conduce, permitiendo a los investigadores agregar y editar información utilizando herramientas web sencillas[4]. Actualmente, más de cien anotadores de la comunidad ayudan a curar la base de datos[4]. El SGN puede accederse en <http://solgenomics.net/>[4].
 
-Citations:
+Bibliografía:
 [1] https://pubmed.ncbi.nlm.nih.gov/34390575/
 [2] https://www.semanticscholar.org/paper/4ef455dfae10b4bcc724d37cada66d593bf2768b
 [3] https://www.semanticscholar.org/paper/7bec4fe28e8ec8be4b9d73529d4cad96fc3180d0
 [4] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3013765/
+
+# Programación Reactiva
+
+La **programación reactiva** es un paradigma de programación que se centra en la propagación automática de cambios y la gestión eficiente de eventos sobre un conjunto de datos, utilizando flujos de datos finitos o infinitos de manera asíncrona. Este enfoque es fundamental en el desarrollo de sistemas responsivos, resilientes y elásticos.
+
+## Principios y características
+
+La programación reactiva se basa en el **Reactive Manifesto**, que establece que los sistemas reactivos deben ser:
+
+- **Responsivos**: proporcionar respuestas rápidas y consistentes ante las solicitudes de los usuarios.
+- **Resilientes**: capaces de recuperarse automáticamente de fallos y errores sin comprometer la integridad del sistema.
+- **Elásticos**: escalables y capaces de adaptarse dinámicamente a cambios en la carga de trabajo.
+
+## Operadores y flujos de datos
+
+En la programación reactiva, los operadores son funciones que permiten trabajar con flujos de datos de manera eficiente. Estos operadores incluyen:
+
+- Operadores de **creación**: para generar flujos de datos.
+- Operadores de **transformación**: para modificar o transformar los elementos de los flujos.
+- Operadores de **filtrado**: para seleccionar elementos específicos de los flujos.
+- Operadores de **combinación**: para combinar múltiples flujos en uno solo.
+- Operadores de **multicast**: para compartir un flujo de datos entre múltiples suscriptores.
+- Operadores de **manejo de errores**: para gestionar errores de manera eficiente.
+- Operadores de **utilidad, condicionales y booleanos**: para realizar operaciones útiles y lógicas.
+- Operadores **matemáticos**: para realizar operaciones matemáticas en los flujos de datos.
+
+Algunos ejemplos de operadores comunes son `map()`, que transforma cada elemento de la secuencia observable, y `filter()`, que filtra los elementos de la colección. Estos operadores son fundamentales para manipular y transformar flujos de datos de manera declarativa y componer operaciones de forma sencilla y legible.
+
+## Herramientas y librerías
+
+Existen varias librerías populares que brindan soporte para la programación reactiva en diferentes lenguajes de programación. Algunas de estas librerías son:
+
+- **RxJava**: una librería para programación reactiva en Java.
+- **Project Reactor**: un framework para programación reactiva en Java y Kotlin.
+
+## Desafíos y consideraciones
+
+Aunque la programación reactiva ofrece beneficios significativos en términos de calidad del servicio, rendimiento y escalabilidad, también plantea desafíos importantes, como:
+
+- Modificación del estilo de programación: requerimiento de un cambio de paradigma en la forma de pensar y diseñar el código.
+- Dificultad en el diagnóstico de errores: la naturaleza asíncrona de la programación reactiva puede dificultar la detección y corrección de errores.
+- Complejidad en el razonamiento del código: la composición de operadores y la manipulación de flujos de datos pueden aumentar la complejidad del código y dificultar su comprensión.
+
+## Bibliografía
+
+1. [Curso de programación reactiva en Java - FormadoresIT](https://formadoresit.es/formacion-en-empresas/formacion/cursos-java-madrid/cursos-servicios-web/curso-programacion-reactiva-java/)
+2. [El paradigma de la programación reactiva: claves para entenderla - Blog de GFT](https://blog.gft.com/es/2018/03/06/el-paradigma-de-la-programacion-reactiva-claves-para-entenderla/)
+3. [Programación reactiva - DannyelOj/CONSULTA2BIM_PROG_REAC Wiki](https://github-wiki-see.page/m/DannyelOj/CONSULTA2BIM_PROG_REAC/wiki/Programaci%C3%B3n-Reactiva)
+4. [Programación reactiva - DevExpert](https://devexpert.io/programacion-reactiva/)
+5. [Programación reactiva: uso de la librería RxJS - Adictos al Trabajo](https://www.adictosaltrabajo.com/2017/11/14/programacion-reactiva-uso-de-la-libreria-rxjs/)
+
