@@ -148,8 +148,10 @@ Algunos ejemplos de operadores comunes en la programación reactiva incluyen:
 - `flatMap()`: Transforma cada elemento de un flujo de datos en un nuevo flujo, y luego combina todos los flujos resultantes en uno solo.
 - `retry()`: Reintenta emitir los elementos de un flujo de datos en caso de que ocurra un error, hasta que se complete con éxito o se alcance un límite de intentos.
 
-Bibliografía:
-[1] https://pubmed.ncbi.nlm.nih.gov/34390575/
-[2] https://www.semanticscholar.org/paper/4ef455dfae10b4bcc724d37cada66d593bf2768b
-[3] https://www.semanticscholar.org/paper/7bec4fe28e8ec8be4b9d73529d4cad96fc3180d0
-[4] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3013765/
+## Bibliografía
+
+1. [Curso de programación reactiva en Java - FormadoresIT](https://formadoresit.es/formacion-en-empresas/formacion/cursos-java-madrid/cursos-servicios-web/curso-programacion-reactiva-java/)
+2. [El paradigma de la programación reactiva: claves para entenderla - Blog de GFT](https://blog.gft.com/es/2018/03/06/el-paradigma-de-la-programacion-reactiva-claves-para-entenderla/)
+3. [Programación reactiva - DannyelOj/CONSULTA2BIM_PROG_REAC Wiki](https://github-wiki-see.page/m/DannyelOj/CONSULTA2BIM_PROG_REAC/wiki/Programaci%C3%B3n-Reactiva)
+4. [Programación reactiva - DevExpert](https://devexpert.io/programacion-reactiva/)
+5. [Programación reactiva: uso de la librería RxJS - Adictos al Trabajo](https://www.adictosaltrabajo.com/2017/11/14/programacion-reactiva-uso-de-la-libreria-rxjs/)
