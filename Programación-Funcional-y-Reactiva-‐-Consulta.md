@@ -110,7 +110,38 @@ El Sol Genomics Network (SGN) es un proyecto de software abierto que desarrolla 
  y sus parientes cercanos, con tipos de datos que van desde cromosomas y genes a fenotipos y accesiones[4]. El SGN alberga varios mapas genómicos y secuencias, incluyendo un pre-lanzamiento del genoma de tomate (Solanum lycopersicum cv Heinz 1706)[4]. Un nuevo componente de transcriptoma ha sido agregado para almacenar datos de RNA-seq y microarray[4].
 
 El SGN es un proyecto de software abierto, donde todos los códigos y trabajos de desarrollo están públicamente visibles en GitHub[4]. La arquitectura del SGN combina esquemas específicos de SGN y el esquema comunitario desarrollado Chado (<http://gmod.org/wiki/Chado>) para compatibilidad con otros sistemas de bases de datos genómicas[4]. El modelo de curación del SGN es comunidad-conduce, permitiendo a los investigadores agregar y editar información utilizando herramientas web sencillas[4]. Actualmente, más de cien anotadores de la comunidad ayudan a curar la base de datos[4]. El SGN puede accederse en <http://solgenomics.net/>[4].
+Operadores en la programación reactiva
+Los operadores son elementos fundamentales en la programación reactiva, ya que permiten manipular y transformar flujos de datos de manera eficiente y declarativa. Estos operadores pueden aplicarse a flujos de datos para realizar una amplia variedad de tareas, como filtrar, transformar, combinar y manipular eventos.
 
+Tipos de operadores
+Los operadores en la programación reactiva pueden clasificarse en varias categorías, según la función que desempeñan:
+
+Operadores de creación: Generan flujos de datos a partir de diferentes fuentes, como colecciones, eventos del sistema o datos asincrónicos.
+
+Operadores de transformación: Modifican los elementos de un flujo de datos, aplicando funciones de transformación a cada elemento.
+
+Operadores de filtrado: Se utilizan para seleccionar elementos específicos de un flujo de datos, según ciertos criterios de filtrado.
+
+Operadores de combinación: Permiten combinar múltiples flujos de datos en uno solo, ya sea concatenando, fusionando o combinando los elementos de los flujos de entrada.
+
+Operadores de multicast: Comparten un flujo de datos entre múltiples suscriptores, permitiendo que varios observadores reciban las mismas actualizaciones.
+
+Operadores de manejo de errores: Gestionan errores que pueden ocurrir durante la emisión o manipulación de datos, proporcionando mecanismos para manejar y recuperarse de estas situaciones.
+
+Operadores de utilidad, condicionales y booleanos: Realizan operaciones útiles, lógicas o condicionales en los flujos de datos, permitiendo tomar decisiones o aplicar transformaciones basadas en ciertas condiciones.
+
+Operadores matemáticos: Realizan operaciones matemáticas en los elementos de los flujos de datos, como suma, resta, multiplicación o división.
+
+Ejemplos de operadores comunes
+Algunos ejemplos de operadores comunes en la programación reactiva incluyen:
+
+map(): Transforma cada elemento de un flujo de datos aplicando una función de mapeo.
+filter(): Filtra los elementos de un flujo de datos según un criterio de filtrado.
+merge(): Combina múltiples flujos de datos en un solo flujo, emitiendo los elementos en el orden en que se reciben.
+zip(): Combina elementos de múltiples flujos de datos en pares, emitiendo un nuevo par cada vez que se reciben elementos en todos los flujos de entrada.
+flatMap(): Transforma cada elemento de un flujo de datos en un nuevo flujo, y luego combina todos los flujos resultantes en uno solo.
+retry(): Reintenta emitir los elementos de un flujo de datos en caso de que ocurra un error, hasta que se complete con éxito o se alcance un límite de intentos.
+Estos son solo algunos ejemplos de los numerosos operadores disponibles en las bibliotecas de programación reactiva. Los operadores permiten realizar manipulaciones sofisticadas en los flujos de datos de manera declarativa y eficiente, lo que facilita la construcción de aplicaciones reactivas complejas.
 Bibliografía:
 [1] https://pubmed.ncbi.nlm.nih.gov/34390575/
 [2] https://www.semanticscholar.org/paper/4ef455dfae10b4bcc724d37cada66d593bf2768b
